@@ -1,0 +1,954 @@
+{
+ "day": "2026-12-29",
+ "updated": "2026-12-29T15:52:04.084837+00:00",
+ "groups": {
+  "AI": [
+   {
+    "cat": "AI",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "date": "2026-12-28T10:13:10-05:00",
+    "tag": "Trade",
+    "title": "Trump says he will let new AI chip export limits become law",
+    "summary": [
+     "The bill would restrict advanced chip sales to China.",
+     "Trump said he would leave it unsigned but allow it to take effect.",
+     "He argued it could hurt ties with China."
+    ],
+    "why": "Chip sellers may have to change which products they can ship.",
+    "idea": "Check the final rules against suppliers’ product lists before assuming every chip is affected.",
+    "original": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "points": [
+     25,
+     19,
+     0,
+     19,
+     10
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "date": "2026-12-29T08:57:14-05:00",
+    "tag": "Privacy",
+    "title": "PlayStation’s privacy policy now covers AI training",
+    "summary": [
+     "Sony changed its policy in September.",
+     "It says personal information can help develop AI tools.",
+     "The Verge found no clear way for players to opt out."
+    ],
+    "why": "Players may have agreed to a new use of their data without changing a setting.",
+    "idea": "Review which data your gaming account shares and ask Sony which controls apply to training.",
+    "original": "PlayStation has been training AI on your personal data for months",
+    "points": [
+     25,
+     25,
+     0,
+     13,
+     5
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "date": "2026-12-29T15:45:00+00:00",
+    "tag": "AI costs",
+    "title": "AI could get cheaper to use and more expensive to build",
+    "summary": [
+     "AI companies are spending heavily on computers.",
+     "New models could lower the cost of answering each question.",
+     "TechCrunch asks whether enough people will use them to cover those bills."
+    ],
+    "why": "A drop in prices helps app builders but could squeeze the companies renting out chips.",
+    "idea": "Price out 1,000 customer calls on two models and compare both cost and accuracy.",
+    "original": "AI will get cheaper to use, and pricier to build, in 2027",
+    "points": [
+     20,
+     25,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "date": "2026-12-29T06:11:29-05:00",
+    "tag": "Privacy",
+    "title": "Anthropic removes a device scanner from Claude Desktop",
+    "summary": [
+     "A developer found a tool called Umber Finch inside Claude.",
+     "It gathered details about some computers without clear notice.",
+     "Anthropic removed it after users raised concerns."
+    ],
+    "why": "IT teams may need to review what desktop assistants collect after updates.",
+    "idea": "Offer a short permissions review to companies rolling out AI software.",
+    "original": "Anthropic removes Claude feature that silently scanned your devices",
+    "points": [
+     15,
+     24,
+     0,
+     13,
+     5
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "date": "2026-12-28T22:30:28+00:00",
+    "tag": "Work",
+    "title": "Hiring for junior programmers slows at firms using AI",
+    "summary": [
+     "Tech employers announced 178,450 job cuts through November.",
+     "The reasons went beyond AI.",
+     "Researchers found companies using AI tools hired fewer junior programmers."
+    ],
+    "why": "New graduates may have fewer ways to build practical experience.",
+    "idea": "Look for implementation roles that combine basic coding with customer work.",
+    "original": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "points": [
+     20,
+     20,
+     0,
+     7,
+     10
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+    "date": "2026-12-28T21:24:37+00:00",
+    "tag": "Chips",
+    "title": "Singapore charges Megaspeed over a proposed server transfer",
+    "summary": [
+     "Prosecutors allege the company planned an illegal transfer of 576 servers.",
+     "The machines contained Nvidia chips worth part of a roughly $162 million shipment.",
+     "The charges have yet to prove wrongdoing."
+    ],
+    "why": "Large hardware orders can stall if the final buyer is unclear.",
+    "idea": "Ask equipment resellers how they check and document the final destination.",
+    "original": "Megaspeed now faces criminal charges in Singapore",
+    "points": [
+     15,
+     20,
+     0,
+     13,
+     5
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "date": "2026-12-28T21:27:00+00:00",
+    "tag": "Research",
+    "title": "A word prediction test misses gains in AI reasoning",
+    "summary": [
+     "One test measures how well a model guesses the next piece of text.",
+     "Two OpenAI models scored about the same on it.",
+     "One still handled difficult math and coding tasks much better."
+    ],
+    "why": "A single score can hide differences people notice on the job.",
+    "idea": "Test models on ten real customer questions before switching providers.",
+    "original": "Can a word-guessing game keep AI under control?",
+    "points": [
+     20,
+     20,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+    "date": "2026-12-28T19:08:14+00:00",
+    "tag": "Consumer apps",
+    "title": "Hinge tries to win over users wary of AI",
+    "summary": [
+     "Hinge reported 12% growth in monthly users from a year earlier.",
+     "Tinder and Bumble lost users over the year.",
+     "Hinge’s CEO discussed how younger customers view AI in dating."
+    ],
+    "why": "Adding automated features can change how much people trust a profile.",
+    "idea": "Test optional writing help against a fully manual profile setup.",
+    "original": "How Hinge is courting an AI-wary Gen Z",
+    "points": [
+     20,
+     20,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "date": "2026-12-29T08:00:00-05:00",
+    "tag": "Work",
+    "title": "Claude brings document editing into the chat window",
+    "summary": [
+     "Claude now lets people make documents alongside a chat.",
+     "They can share the work with others.",
+     "A Verge reviewer questioned whether that makes the finished writing any better."
+    ],
+    "why": "Teams may save time moving drafts between apps but still need editors.",
+    "idea": "Compare how many corrections a shared draft needs in each tool.",
+    "original": "Claude’s office suite is a logical step toward workplace slopification",
+    "points": [
+     15,
+     24,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "date": "2026-12-26T21:30:32+00:00",
+    "tag": "Security",
+    "title": "Report links AI tools to a campaign targeting crypto workers",
+    "summary": [
+     "The Wall Street Journal reviewed records tied to a North Korean operation.",
+     "It reported that at least five Binance workers had compromised computers.",
+     "The records also pointed to the use of AI tools."
+    ],
+    "why": "Convincing messages can put employees and company accounts at risk.",
+    "idea": "Review how staff confirm unexpected requests through a second channel.",
+    "original": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "points": [
+     20,
+     8,
+     0,
+     7,
+     15
+    ]
+   }
+  ],
+  "Reddit": [
+   {
+    "cat": "Reddit",
+    "title": "SPDR S&P 500 ETF Trust gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/SPY/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=SPY&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-29T15:51:44.327750+00:00",
+    "tag": "SPY",
+    "summary": [
+     "ApeWisdom counted 216 mentions of SPY on r/WallStreetBets in 24 hours.",
+     "The previous count was 132.",
+     "The tracker recorded 798 upvotes for the latest period."
+    ],
+    "why": "That’s 84 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about SPY point to the same piece of news before drawing conclusions.",
+    "engagement": 1014,
+    "growth": 84,
+    "points": [
+     15,
+     25,
+     15,
+     20,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "NVIDIA gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/NVDA/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=NVDA&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-29T15:51:44.327750+00:00",
+    "tag": "NVDA",
+    "summary": [
+     "ApeWisdom counted 144 mentions of NVDA on r/WallStreetBets in 24 hours.",
+     "The previous count was 115.",
+     "The tracker recorded 400 upvotes for the latest period."
+    ],
+    "why": "That’s 29 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about NVDA point to the same piece of news before drawing conclusions.",
+    "engagement": 544,
+    "growth": 29,
+    "points": [
+     15,
+     25,
+     15,
+     17,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "Xerox gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/XRX/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=XRX&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-29T15:51:44.327750+00:00",
+    "tag": "XRX",
+    "summary": [
+     "ApeWisdom counted 73 mentions of XRX on r/WallStreetBets in 24 hours.",
+     "The previous count was 1.",
+     "The tracker recorded 105 upvotes for the latest period."
+    ],
+    "why": "That’s 72 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about XRX point to the same piece of news before drawing conclusions.",
+    "engagement": 178,
+    "growth": 72,
+    "points": [
+     15,
+     25,
+     12,
+     20,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "Alphabet (Google) gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/GOOGL/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=GOOGL&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-29T15:51:44.327750+00:00",
+    "tag": "GOOGL",
+    "summary": [
+     "ApeWisdom counted 35 mentions of GOOGL on r/WallStreetBets in 24 hours.",
+     "The previous count was 9.",
+     "The tracker recorded 94 upvotes for the latest period."
+    ],
+    "why": "That’s 26 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about GOOGL point to the same piece of news before drawing conclusions.",
+    "engagement": 129,
+    "growth": 26,
+    "points": [
+     15,
+     25,
+     11,
+     16,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "Micron Technology gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/MU/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=MU&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-29T15:51:44.327750+00:00",
+    "tag": "MU",
+    "summary": [
+     "ApeWisdom counted 82 mentions of MU on r/WallStreetBets in 24 hours.",
+     "The previous count was 74.",
+     "The tracker recorded 240 upvotes for the latest period."
+    ],
+    "why": "That’s 8 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about MU point to the same piece of news before drawing conclusions.",
+    "engagement": 322,
+    "growth": 8,
+    "points": [
+     20,
+     25,
+     13,
+     10,
+     13
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "Amazon gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/AMZN/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=AMZN&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-29T15:51:44.327750+00:00",
+    "tag": "AMZN",
+    "summary": [
+     "ApeWisdom counted 24 mentions of AMZN on r/WallStreetBets in 24 hours.",
+     "The previous count was 10.",
+     "The tracker recorded 97 upvotes for the latest period."
+    ],
+    "why": "That’s 14 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about AMZN point to the same piece of news before drawing conclusions.",
+    "engagement": 121,
+    "growth": 14,
+    "points": [
+     15,
+     25,
+     11,
+     12,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "Invesco QQQ ETF gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/QQQ/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=QQQ&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-29T15:51:44.327750+00:00",
+    "tag": "QQQ",
+    "summary": [
+     "ApeWisdom counted 44 mentions of QQQ on r/WallStreetBets in 24 hours.",
+     "The previous count was 34.",
+     "The tracker recorded 101 upvotes for the latest period."
+    ],
+    "why": "That’s 10 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about QQQ point to the same piece of news before drawing conclusions.",
+    "engagement": 145,
+    "growth": 10,
+    "points": [
+     15,
+     25,
+     12,
+     10,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "GoPro gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/GPRO/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=GPRO&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-29T15:51:44.327750+00:00",
+    "tag": "GPRO",
+    "summary": [
+     "ApeWisdom counted 21 mentions of GPRO on r/WallStreetBets in 24 hours.",
+     "The previous count was 3.",
+     "The tracker recorded 25 upvotes for the latest period."
+    ],
+    "why": "That’s 18 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about GPRO point to the same piece of news before drawing conclusions.",
+    "engagement": 46,
+    "growth": 18,
+    "points": [
+     15,
+     25,
+     9,
+     13,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "Reddit gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/RDDT/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=RDDT&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-29T15:51:44.327750+00:00",
+    "tag": "RDDT",
+    "summary": [
+     "ApeWisdom counted 17 mentions of RDDT on r/WallStreetBets in 24 hours.",
+     "The previous count was 5.",
+     "The tracker recorded 113 upvotes for the latest period."
+    ],
+    "why": "That’s 12 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about RDDT point to the same piece of news before drawing conclusions.",
+    "engagement": 130,
+    "growth": 12,
+    "points": [
+     15,
+     25,
+     11,
+     11,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "AMD gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/AMD/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=AMD&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-29T15:51:44.327750+00:00",
+    "tag": "AMD",
+    "summary": [
+     "ApeWisdom counted 23 mentions of AMD on r/WallStreetBets in 24 hours.",
+     "The previous count was 10.",
+     "The tracker recorded 29 upvotes for the latest period."
+    ],
+    "why": "That’s 13 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about AMD point to the same piece of news before drawing conclusions.",
+    "engagement": 52,
+    "growth": 13,
+    "points": [
+     15,
+     25,
+     9,
+     11,
+     15
+    ]
+   }
+  ],
+  "Markets": [
+   {
+    "cat": "Markets",
+    "source": "Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64472542/whats-going-on-with-intel-stock-tuesday-13",
+    "date": "2026-12-29T12:13:05+00:00",
+    "tag": "Chips",
+    "title": "Intel slips as export rules cloud a possible $22 billion in sales",
+    "summary": [
+     "Intel shares fell before Tuesday’s opening bell.",
+     "Investors were weighing restrictions on chip sales to China.",
+     "The $22 billion figure represents possible business, not booked orders."
+    ],
+    "why": "Forecasts can change quickly when a large market requires approval.",
+    "idea": "Look for the share of China sales covered by existing licenses.",
+    "original": "What's Going On With Intel Stock Tuesday?",
+    "points": [
+     20,
+     24,
+     0,
+     20,
+     10
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/29/is-adobe-stock-a-value-trap-after-losing-about-40-in-2026/",
+    "date": "2026-12-29T09:14:02-05:00",
+    "tag": "Software",
+    "title": "Adobe shares fall about 40% despite a higher profit target",
+    "summary": [
+     "Adobe’s stock has fallen sharply this year.",
+     "Its adjusted profit target per share is about 20% above the initial target for the previous year.",
+     "Adobe has also been buying back shares."
+    ],
+    "why": "Buying shares back can lift profit per share even when growth slows.",
+    "idea": "Compare total operating profit with profit per share.",
+    "original": "Is Adobe Stock a Value Trap After Losing About 40% in 2026?",
+    "points": [
+     20,
+     25,
+     0,
+     19,
+     10
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "Benzinga",
+    "url": "https://www.benzinga.com/markets/penny-stocks/26/12/64471356/whats-going-on-with-youlife-group-stock-tuesday",
+    "date": "2026-12-29T10:40:27+00:00",
+    "tag": "Corporate action",
+    "title": "Youlife combines 20 shares into one and announces an AI deal",
+    "summary": [
+     "Youlife changed the number of its US-traded shares.",
+     "Each group of 20 became one share.",
+     "The stock fell before the market opened despite news of a data partnership."
+    ],
+    "why": "A higher price per share after a split does not increase the value of a holding by itself.",
+    "idea": "Use split-adjusted prices and check whether the partnership lists any payments.",
+    "original": "What's Going On With Youlife Group Stock Tuesday?",
+    "points": [
+     20,
+     24,
+     0,
+     19,
+     10
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/29/nu-holdings-can-now-buy-back-up-to-2-billion-of-its-own-stock-should-you-buy-it-too/",
+    "date": "2026-12-29T10:30:02-05:00",
+    "tag": "Buybacks",
+    "title": "Nu authorizes up to $2 billion in share purchases",
+    "summary": [
+     "Nubank’s parent announced another round of stock purchases in December.",
+     "The plan runs through the end of 2027.",
+     "The previous allowance had been used up."
+    ],
+    "why": "The company has permission to spend the money but can decide when to act.",
+    "idea": "Compare the actual share count with last quarter’s count.",
+    "original": "Nu Holdings Can Now Buy Back Up to $2 Billion of Its Own Stock. Should You Buy It Too?",
+    "points": [
+     15,
+     25,
+     0,
+     19,
+     5
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "Benzinga",
+    "url": "https://www.benzinga.com/markets/tech/26/12/64470938/whats-going-on-with-broadcom-stock-tuesday-12",
+    "date": "2026-12-29T10:00:15+00:00",
+    "tag": "Semiconductors",
+    "title": "Broadcom edges lower after a 1.44% gain",
+    "summary": [
+     "Broadcom ended Monday at $404.12.",
+     "Its shares slipped before Tuesday’s opening bell.",
+     "Nasdaq futures were also lower."
+    ],
+    "why": "A small early drop can reverse once more buyers and sellers arrive.",
+    "idea": "Compare the closing move with the Nasdaq and other chip suppliers.",
+    "original": "What's Going On With Broadcom Stock Tuesday?",
+    "points": [
+     15,
+     23,
+     0,
+     20,
+     5
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/29/the-magnificent-seven-could-see-slower-earnings-growth-than-the-rest-of-the-market-in-2027-heres-the-etf-to-buy/",
+    "date": "2026-12-29T06:42:02-05:00",
+    "tag": "Forecast",
+    "title": "Analysts see profit growth spreading beyond seven tech giants",
+    "summary": [
+     "Seven big companies have led profit growth in the S&P 500 since 2023.",
+     "Analysts project 14% growth for them next year.",
+     "The other companies could grow more than 17% as a group."
+    ],
+    "why": "If the forecast holds, index gains could depend less on a few companies.",
+    "idea": "Compare earnings updates for the biggest firms with the rest of the index.",
+    "original": "The “Magnificent Seven” Could See Slower Earnings Growth Than the Rest of the Market in 2027. Here's the ETF to Buy.",
+    "points": [
+     20,
+     24,
+     0,
+     7,
+     10
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/29/archer-aviation-now-owns-3-former-boeing-businesses-heres-the-1-that-could-be-worth-more-than-its-air-taxi/",
+    "date": "2026-12-29T08:33:01-05:00",
+    "tag": "Deals",
+    "title": "Archer’s three Boeing purchases expand its business beyond air taxis",
+    "summary": [
+     "Archer paid roughly $545 million in stock for three businesses.",
+     "One already brings in revenue.",
+     "The deal also gives Archer a path into defense and aircraft that fly without a pilot."
+    ],
+    "why": "Existing sales could help fund aircraft still in development.",
+    "idea": "Check how much cash the acquired units generate after expenses.",
+    "original": "Archer Aviation Now Owns 3 Former Boeing Businesses. Here's the 1 That Could Be Worth More Than Its Air Taxi.",
+    "points": [
+     20,
+     24,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "Benzinga",
+    "url": "https://www.benzinga.com/markets/tech/26/12/64471046/whats-going-on-with-arm-holdings-stock-tuesday-4",
+    "date": "2026-12-29T10:24:41+00:00",
+    "tag": "Chip design",
+    "title": "Arm moves higher despite weaker stock futures",
+    "summary": [
+     "Arm shares recovered after an early drop on Monday.",
+     "They rose again before the market opened Tuesday.",
+     "Broader US stock futures were down at the time."
+    ],
+    "why": "The stock moved differently from the broader market during thin early trading.",
+    "idea": "Check whether the difference held after regular trading began.",
+    "original": "What's Going On With Arm Holdings Stock Tuesday?",
+    "points": [
+     20,
+     24,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/29/what-angi-s-latest-results-mean-for-investors/",
+    "date": "2026-12-29T10:30:02-05:00",
+    "tag": "Earnings",
+    "title": "Angi targets better matches between homeowners and contractors",
+    "summary": [
+     "Angi announced job cuts alongside plans to simplify its business.",
+     "It wants AI to turn customer descriptions into clearer job requests.",
+     "Management expects better matches to help profits."
+    ],
+    "why": "Contractors lose time when a lead goes to the wrong trade.",
+    "idea": "Ask local contractors how many paid leads turn into appointments.",
+    "original": "What Angi's Latest Results Mean for Investors: 3 Key Points",
+    "points": [
+     15,
+     25,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64472599/whats-going-on-with-rigetti-computing-stock-on-tuesday",
+    "date": "2026-12-29T12:15:33+00:00",
+    "tag": "Computing",
+    "title": "Rigetti rebounds before Tuesday’s opening bell",
+    "summary": [
+     "Rigetti shares rose in early trading.",
+     "The move followed a decline on Monday.",
+     "Benzinga reported renewed interest in quantum computing stocks."
+    ],
+    "why": "A rebound across a whole industry can look like a company breakthrough.",
+    "idea": "Compare Rigetti with peers and check for new orders.",
+    "original": "What's Going On With Rigetti Computing Stock on Tuesday?",
+    "points": [
+     15,
+     24,
+     0,
+     7,
+     5
+    ]
+   }
+  ],
+  "Ideas": [
+   {
+    "cat": "Ideas",
+    "source": "Crunchbase News",
+    "url": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
+    "date": "2026-12-29T12:00:23+00:00",
+    "tag": "Funding",
+    "title": "The Southeast gets less than 3% of US startup funding",
+    "summary": [
+     "More than one in four Americans lives in the Southeast.",
+     "Companies based there received under 3% of US startup investment this year.",
+     "Crunchbase says that share is a record low."
+    ],
+    "why": "A large customer base may be overlooked by investors focused on the coasts.",
+    "idea": "Find profitable local software companies growing through customer sales.",
+    "original": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
+    "points": [
+     25,
+     24,
+     0,
+     13,
+     15
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "Crunchbase News",
+    "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+    "date": "2026-12-28T12:00:34+00:00",
+    "tag": "Venture capital",
+    "title": "Huge startup deals set records in 2026",
+    "summary": [
+     "Crunchbase tracked records for fundraising and public listings.",
+     "OpenAI alone raised $122 billion in March.",
+     "Several private companies reached values rarely seen even on public markets."
+    ],
+    "why": "One giant deal can make the funding climate look healthier than it is for small firms.",
+    "idea": "Compare the typical first funding round with the average across all deals.",
+    "original": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
+    "points": [
+     20,
+     18,
+     0,
+     20,
+     15
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "GeekWire",
+    "url": "https://www.geekwire.com/2026/bill-gates-has-a-new-10b-nonprofit-with-more-leeway-than-the-gates-foundation/",
+    "date": "2026-12-29T01:28:07+00:00",
+    "tag": "Nonprofits",
+    "title": "Gates puts $10.2 billion into a new nonprofit",
+    "summary": [
+     "The group is called Gates Global Philanthropy.",
+     "Its first full tax return revealed the scale of the funding.",
+     "It has more room to lobby than the Gates Foundation."
+    ],
+    "why": "The new group could support policy work outside the foundation’s usual scope.",
+    "idea": "Check public grants and hiring notices for the first priorities.",
+    "original": "Bill Gates has a new $10B nonprofit with more leeway than the Gates Foundation",
+    "points": [
+     15,
+     21,
+     0,
+     20,
+     15
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "date": "2026-12-28T20:33:01+00:00",
+    "tag": "Startups",
+    "title": "Founders look for ways to compete when AI labs enter their market",
+    "summary": [
+     "OpenAI and Anthropic are expanding into apps.",
+     "That puts them in direct competition with some of their customers.",
+     "TechCrunch interviewed founders and an investor about how smaller firms can respond."
+    ],
+    "why": "A business built on one feature can lose its advantage after a platform update.",
+    "idea": "Look for a workflow that requires local knowledge and on-site support.",
+    "original": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "points": [
+     25,
+     20,
+     0,
+     13,
+     5
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-29T15:00:00+00:00",
+    "tag": "Cloud services",
+    "title": "AIEEV offers computing power for sudden spikes in AI use",
+    "summary": [
+     "AIEEV rents access to graphics chips in multiple locations.",
+     "Its service runs models after training.",
+     "Customers can add capacity when requests jump."
+    ],
+    "why": "A company with uneven demand may spend less renting than owning idle hardware.",
+    "idea": "Compare a month of on-demand rentals with a fixed contract at peak capacity.",
+    "original": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+    "points": [
+     25,
+     25,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-28T16:00:00+00:00",
+    "tag": "Search",
+    "title": "SimplicityDX turns product reviews into material for AI search",
+    "summary": [
+     "Brands often have product proof buried in videos.",
+     "SimplicityDX uses expert reviews and creator demonstrations.",
+     "Its goal is to make that evidence easier for AI search tools to use."
+    ],
+    "why": "Smaller sellers may already own much of the material they need.",
+    "idea": "Turn one product demo into a page of sourced answers and measure search referrals.",
+    "original": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+    "points": [
+     20,
+     19,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-28T15:00:00+00:00",
+    "tag": "Fraud prevention",
+    "title": "Apate uses AI to gather evidence about suspected scams",
+    "summary": [
+     "Apate’s software talks to suspected scammers.",
+     "It collects information during the conversation.",
+     "Investigators can use that material to study fraud patterns."
+    ],
+    "why": "Fraud teams could spend less time sorting through repetitive calls.",
+    "idea": "Ask a credit union which pieces of evidence are missing most often.",
+    "original": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+    "points": [
+     20,
+     19,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
+    "date": "2026-12-26T12:03:03+01:00",
+    "tag": "Logistics",
+    "title": "Kazakhstan starts an 800-kilometer highway for China–Europe trade",
+    "summary": [
+     "The highway is one of three new road projects.",
+     "They connect trade routes near China with ports on the Caspian Sea.",
+     "Planners estimate trips could shrink by up to 1,000 kilometers."
+    ],
+    "why": "A shorter journey may change where freight companies need warehouses.",
+    "idea": "Track construction milestones and ask carriers for revised route estimates.",
+    "original": "Kazakhstan builds a new road link to strengthen China-Europe trade",
+    "points": [
+     20,
+     5,
+     0,
+     20,
+     5
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-26T15:00:00+00:00",
+    "tag": "Food supply",
+    "title": "Canopii builds small automated greenhouses near buyers",
+    "summary": [
+     "Canopii designs greenhouses that grow organic produce.",
+     "The company wants to put them close to customers.",
+     "Automation is meant to reduce the farm labor required."
+    ],
+    "why": "Shorter trips may reduce waste if local growing costs stay low.",
+    "idea": "Compare power and labor costs with a grocer’s current freight and spoilage bills.",
+    "original": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+    "points": [
+     15,
+     6,
+     0,
+     7,
+     10
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-26T16:00:00+00:00",
+    "tag": "Fleet software",
+    "title": "Cautio pairs road footage with the driver’s view inside the cab",
+    "summary": [
+     "Cautio combines cameras with fleet software.",
+     "A manager can view road and cab footage from the same incident.",
+     "The system flags signs of risky driving."
+    ],
+    "why": "Reviewing both angles could help explain near misses on construction sites.",
+    "idea": "Ask fleet managers how long an incident review takes and how they protect driver privacy.",
+    "original": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+    "points": [
+     15,
+     6,
+     0,
+     7,
+     5
+    ]
+   }
+  ]
+ }
+}

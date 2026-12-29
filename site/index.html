@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>In the Loop · Daily intelligence</title>
+<style>
+*{box-sizing:border-box}body{--bg:#f7f8f5;--paper:#fff;--ink:#172d27;--dim:#576963;--line:#dce3dd;--accent:#11634d;--soft:#e5f3eb;--orange:#b64c19;--warm:#fff5ea;background:var(--bg);color:var(--ink);margin:0;font:15px/1.5 system-ui,sans-serif}
+body.dark{--bg:#101916;--paper:#18241f;--ink:#eff6f2;--dim:#aec2b9;--line:#34433d;--accent:#83dfb6;--soft:#213e34;--orange:#ffb284;--warm:#372c24;color-scheme:dark}
+header{background:var(--paper);border-bottom:1px solid var(--line)}main,.bar{width:min(1180px,93%);margin:auto}.bar,.row,nav,button,.brand,.tools{display:flex;align-items:center;gap:10px}.bar,.row{justify-content:space-between}.bar{height:76px}.brand{font-size:23px;letter-spacing:-1px;font-weight:750}.brand svg{color:var(--accent)}
+button,select,input{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:9px;padding:10px 14px;cursor:pointer;font-size:14px;font-weight:550}button:hover,button[aria-pressed=true]{background:var(--soft);color:var(--accent)}button:focus-visible,a:focus-visible{outline:3px solid var(--orange)}svg{flex-shrink:0}#theme{padding:11px}.hero{position:relative;padding:37px 0 29px;isolation:isolate}.hero svg{position:absolute;right:4%;width:42%;top:14%;height:75%;color:var(--accent);z-index:-1}.label,.num,.date{font:600 11px/1.5 ui-monospace,monospace;letter-spacing:1.4px;text-transform:uppercase;color:var(--accent)}h1,h2{font-family:Georgia,serif;font-weight:500;margin:7px 0;letter-spacing:-.043em;line-height:1.09}h1{font-size:clamp(38px,5vw,64px)}h2{font-size:clamp(28px,3.25vw,42px);margin:17px 0}small,.sub,footer{color:var(--dim);font-size:13px}.dot{display:inline-block;background:#329967;width:7px;height:7px;border-radius:100%;margin-right:7px}
+nav{gap:28px;border-bottom:1px solid var(--line)}nav button{border:0;border-bottom:3px solid transparent;border-radius:0;padding:14px 1px;justify-content:center;color:var(--dim);font-size:15px}nav button[aria-pressed=true]{border-color:var(--accent);background:none}.layout{display:grid;grid-template-columns:42% 1fr;gap:30px;margin:24px 0 40px;align-items:start}
+#list{padding-top:7px}.entry{width:100%;text-align:left;align-items:flex-start;gap:15px;padding:17px 14px;border-radius:0;border:0;border-bottom:1px solid var(--line);line-height:1.4;font-size:16px;letter-spacing:-.25px}.entry[aria-pressed=true]{box-shadow:inset 3px 0 var(--accent);border-radius:6px;color:var(--ink)}.entry small{display:block;margin-top:6px;font-size:12px;font-weight:450;letter-spacing:0}.num{font-size:14px;letter-spacing:0;color:var(--dim)}.entry[aria-pressed=true] .num{color:var(--accent)}.entry>span:nth-child(2){flex:1}
+article{background:var(--paper);border:1px solid var(--line);padding:clamp(20px,3vw,38px);border-radius:16px;position:sticky;top:14px;box-shadow:0 4px 16px #142d2405}article p{line-height:1.68;font-size:16px;margin:6px 0 19px}article .sub{padding-bottom:19px;border-bottom:1px solid var(--line);margin-bottom:19px}.idea{background:var(--warm);padding:17px 20px;border-radius:9px;margin:18px 0 24px}.idea .label{color:var(--orange)}.idea p{margin:5px 0 0}a{color:var(--accent);font-weight:600;text-underline-offset:4px}.source{background:#155540;color:white;padding:12px 17px;border-radius:8px;text-decoration:none;font-size:14px;display:inline-block}details{margin-top:20px;color:var(--dim);font-size:13px}summary{cursor:pointer}#search{margin-top:18px;display:flex;gap:10px}input,select{background:var(--paper);min-width:0}input{flex:1;cursor:text}footer{padding:20px 0 36px;border-top:1px solid var(--line)}[hidden]{display:none!important}#note:not(:empty){padding:10px 0;color:var(--orange)}#back{display:none}#count{padding:0 10px 13px}.tools button{min-height:42px}#detail{overflow-wrap:anywhere}.entry span{overflow-wrap:anywhere}.date{color:var(--dim)}#run{display:block;margin-top:10px}
+@media(max-width:850px){nav{gap:12px;justify-content:space-between}nav button{font-size:13px;gap:5px}.layout{gap:15px}.entry{font-size:14px;padding:14px 8px;gap:9px}.hero svg{width:35%;right:0}.bar{height:65px}}
+@media(max-width:720px){.layout{display:block;margin-top:16px}.tools span,.hero svg{display:none}.tools{gap:6px}.tools button{padding:10px}.brand{font-size:19px;gap:6px}.hero{padding:24px 0 16px}nav{display:grid;grid-template-columns:1fr 1fr;gap:5px;border:none}nav button{border:1px solid var(--line);border-radius:7px;padding:10px 4px;font-size:12px}nav button[aria-pressed=true]{background:var(--soft)}.entry{font-size:16px}.layout:not(.reading) article,.reading section{display:none}#back{display:flex;margin-bottom:14px}article{position:static}.hero small{font-size:12px}#search{flex-direction:column}.label,.date{letter-spacing:.8px}.row{flex-wrap:wrap}}
+</style></head>
+<body><header><div class="bar"><div class="brand"><svg width="37" height="37" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3.3"><ellipse cx="16" cy="20" rx="10" ry="17" transform="rotate(36 16 20)"/><ellipse cx="24" cy="20" rx="10" ry="17" transform="rotate(36 24 20)"/></svg>In the Loop</div><div class="tools"><button id="archive" aria-label="Archive" title="Archive"></button><button id="refresh" aria-label="Refresh" title="Refresh published reports"></button><button id="theme" aria-label="Toggle theme"></button></div></div></header>
+<main><div class="hero"><svg viewBox="0 0 480 145" id="wave" aria-hidden="true"></svg><div id="day" class="label">Daily intelligence</div><h1 id="heading">Daily briefing</h1><small id="updated">Loading reports…</small></div>
+<nav aria-label="Categories"></nav><div id="search" hidden><input type="search" aria-label="Search archive" placeholder="Search headlines, sources and summaries"><select aria-label="Report date"></select></div>
+<div id="note" role="status"></div><div class="layout"><section><div class="row" id="count"></div><div id="list"></div></section><article id="detail"></article></div>
+<footer>Daily at 6:00 AM Central · All times shown in Central Time. Refresh checks for newly published reports.
+<a id="run" hidden>Run a new collection on GitHub ↗</a>
+<details><summary>How stories are checked and ranked</summary>News items must match a dated publisher feed and the linked page headline. These checks confirm the source, not every claim. Automated editions use excerpts from the publisher. Predictions, analysis and user posts may be wrong. Reddit counts come from public posts or ApeWisdom’s WallStreetBets tracker. Scores use topic matches, time since publication, available votes or comments, likely impact and potential for action. Missing engagement counts earn zero. Similar titles and repeated links are filtered. The latest edition may include stories up to four days old when coverage is thin.</details></footer></main>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),icon=p=>'<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="'+p+'"/></svg>'
+const names={AI:'Artificial Intelligence',Reddit:'Reddit Trends',Markets:'Stock Market',Ideas:'Emerging Opportunities'}
+const icons=['M12 2Q13 11 21 12Q13 13 12 22Q11 13 3 12Q11 11 12 2M20 2v5m-2.5-2.5h5','M21 11a9 8 0 1 0-15 6l-2 5 6-3a9 8 0 0 0 11-8M8 11h.1M12 11h.1M16 11h.1','M2 18l7-8 4 4 9-10m-7 0h7v7','M9 18h6m-5 4h4M9 15c0-2-4-3-4-7a7 7 0 0 1 14 0c0 4-4 5-4 7Z']
+$('#wave').innerHTML=Array.from({length:34},(_,i)=>'<path fill="none" stroke="currentColor" stroke-width=".95" opacity="'+(.2+i/70)+'" d="M0 '+(86+i*.55)+' C105 '+(100-i*3)+',125 '+(-90+i*8)+',236 '+(78+i*.9)+' S355 '+(-60+i*4)+',480 '+(44+i*1.8)+'"/>').join('')
+$('#archive').innerHTML=icon('M3 4h18v5H3zM5 9v11h14V9M10 13h4')+'<span>Archive</span>'
+$('#refresh').innerHTML=icon('M21 10a9 9 0 1 0-1 7M21 4v6h-6')+'<span>Refresh</span>'
+function theme(d){document.body.classList.toggle('dark',d);$('#theme').innerHTML=icon(d?'M12 7a5 5 0 1 0 .01 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2':'M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z');try{localStorage.theme=d?'dark':'light'}catch{}}
+try{theme(localStorage.theme?localStorage.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches)}catch{theme(false)}
+$('#theme').onclick=()=>theme(!document.body.classList.contains('dark'))
+let cat='AI',archive=false,reports=[],items=[],idx=0,days=[],cycle=0
+const fmt=(d,full=false)=>new Date(d).toLocaleString('en-US',{timeZone:'America/Chicago',month:'short',day:'numeric',year:full?'numeric':undefined,hour:'numeric',minute:'2-digit'})+' CT'
+const pad=n=>String(n).padStart(2,'0'),layout=$('.layout')
+function draw(){
+ layout.classList.remove('reading')
+ $('#archive').setAttribute('aria-pressed',archive)
+ $('#search').hidden=!archive
+ $('#heading').textContent=archive?'Report archive':'Daily briefing'
+ $('nav').innerHTML=Object.keys(names).map((k,i)=>'<button aria-pressed="'+(cat===k)+'" data-id="'+k+'">'+icon(icons[i])+names[k]+'</button>').join('')
+ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{cat=b.dataset.id;draw()})
+ const q=$('input').value.toLowerCase().trim()
+ items=(archive?reports:reports.slice(0,1)).filter(r=>!archive||!$('select').value||r.day===$('select').value).flatMap(r=>r.groups[cat].map((x,i)=>({...x,rank:i+1,day:r.day}))).filter(x=>!archive||[x.title,x.source,x.tag,x.why,x.idea,...x.summary].join(' ').toLowerCase().includes(q))
+ $('#count').innerHTML='<span class="label">'+(archive?'Results':'Ranked stories')+'</span><small>'+items.length+' '+(items.length===1?'story':'stories')+'</small>'
+ $('#list').innerHTML=items.map((x,i)=>'<button class="entry" data-i="'+i+'"><span class="num">'+pad(x.rank)+'</span><span>'+esc(x.title)+'<small>'+esc(x.source)+' · '+(archive?x.day:fmt(x.date))+'</small></span><span>›</span></button>').join('')||'No stories found.'
+ document.querySelectorAll('.entry').forEach(b=>b.onclick=()=>{show(+b.dataset.i);layout.classList.add('reading');if(matchMedia('(max-width:720px)').matches)layout.scrollIntoView()})
+ show(0)
+}
+function show(i){
+ idx=i;const x=items[i],a=$('#detail');a.hidden=!x;if(!x)return
+ document.querySelectorAll('.entry').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))
+ const link=(u,t,c='')=>/^https:\/\//.test(u)?'<a class="'+c+'" target="_blank" rel="noopener noreferrer" href="'+esc(u)+'">'+t+' ↗</a>':''
+ a.innerHTML='<button id="back">← All stories</button><div class="row"><span class="label">'+pad(x.rank)+' &nbsp; / &nbsp; '+esc(x.tag)+'</span><span class="date">'+(archive?x.day:'Top '+reports[0].groups[cat].length)+'</span></div><h2>'+esc(x.title)+'</h2><div class="sub">'+esc(x.source)+' · '+(x.source==='ApeWisdom'?'Snapshot ':'Published ')+fmt(x.date,true)+'</div><div class="label">'+(cat==='Reddit'?'Discussion activity':x.auto?'Publisher excerpts · may include opinion':'Reported summary')+'</div><p>'+esc(x.summary.join(' '))+'</p><div class="label">Why it matters · Analysis</div><p>'+esc(x.why)+'</p><div class="idea"><div class="label">Potential opportunity</div><p>'+esc(x.idea)+'</p></div><div class="row">'+link(x.url,'Read source','source')+(x.discussion?link(x.discussion,'Search Reddit'):'')+'<button id="next">'+(i+1===items.length?'First':'Next')+' story →</button></div><details><summary>Why this rank?</summary>'+['Relevance','Recency','Engagement','Impact','Actionability'].map((s,j)=>s+' '+x.points[j]+'/'+[25,25,15,20,15][j]).join(' · ')+'</details>'
+ $('#back').onclick=()=>{layout.classList.remove('reading');document.querySelectorAll('.entry')[idx].focus()}
+ $('#next').onclick=()=>{show((idx+1)%items.length);if(matchMedia('(max-width:720px)').matches)layout.scrollIntoView();else document.querySelectorAll('.entry')[idx].scrollIntoView({block:'nearest'})}
+}
+const embedded=null
+async function read(key){
+ if(embedded)return embedded[key]
+ const r=await fetch('reports/'+key+'.json?at='+Date.now(),{cache:'no-store'})
+ if(!r.ok)throw Error()
+ return r.json()
+}
+async function load(manual=false){
+ const token=++cycle;$('#note').textContent='Checking reports…'
+ try{
+ const d=await read('index'),data=await Promise.all((archive?d:d.slice(0,1)).map(read))
+ if(token!==cycle)return
+ const old=$('select').value,r=data[0]
+ days=d;reports=data;$('select').innerHTML='<option value="">All dates</option>'+days.map(v=>'<option>'+esc(v)+'</option>').join('')
+ if(days.includes(old))$('select').value=old
+ $('#day').textContent=new Date(r.day+'T12:00:00Z').toLocaleDateString('en-US',{timeZone:'America/Chicago',weekday:'long',month:'long',day:'numeric',year:'numeric'})
+ $('#updated').innerHTML='<span class="dot"></span>Last successful update · '+fmt(r.updated,true)
+ $('#note').textContent=embedded?'Offline edition · Live updates require the hosted site.':Date.now()-Date.parse(r.updated)>36*3600000?'Showing the last available report.':manual?'Latest published report loaded.':''
+ draw()
+ }catch{if(token===cycle){$('#note').textContent='Could not retrieve reports. Try Refresh again.';if(!reports.length)$('#updated').textContent='Update unavailable'}}
+}
+$('#refresh').onclick=()=>load(true);$('#archive').onclick=()=>{archive=!archive;$('input').value='';$('select').value='';draw();load()}
+$('input').oninput=draw;$('select').onchange=draw
+if(location.hostname.endsWith('.github.io')){$('#run').hidden=false;$('#run').href='https://github.com/GrantPaston123/In-the-Loop/actions/workflows/daily.yml'}
+load();if(!embedded)setInterval(async()=>{if(!document.hidden&&!archive){try{const d=await read('index');if(d[0]!==days[0]||(await read(d[0])).updated!==reports[0]?.updated)load()}catch{}}},300000)
+</script></body></html>

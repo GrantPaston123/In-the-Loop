@@ -1,0 +1,984 @@
+{
+ "day": "2026-12-30",
+ "updated": "2026-12-30T19:07:00.919106+00:00",
+ "groups": {
+  "AI": [
+   {
+    "cat": "AI",
+    "source": "TechCrunch",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "date": "2026-12-29T16:05:00+00:00",
+    "summary": [
+     "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
+     "Here are the semiconductor giant's largest investments.",
+     "No company has capitalized on the AI revolution more dramatically than Nvidia."
+    ],
+    "tag": "Chips",
+    "why": "Chip supply affects how much it costs to run AI services.",
+    "idea": "Compare delivery dates and rental prices for the hardware involved.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     18,
+     0,
+     20,
+     10
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "TechCrunch",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "date": "2026-12-29T15:45:00+00:00",
+    "summary": [
+     "The question in 2027 will be whether AI companies can keep growing usage without eroding the economics that justified their investments in the first place.",
+     "At the same time, the AI buildout is getting more expensive amid increased GPU prices, supply shortages, and rising interest rates from banks that are getting choosier about who they lend to.",
+     "That could spell trouble for a host of neoclouds that have no other revenue to float their massive capital expenditures."
+    ],
+    "tag": "AI tools",
+    "why": "A demo can hide how much checking the finished work needs.",
+    "idea": "Time one real task with and without the tool, including corrections.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     20,
+     18,
+     0,
+     20,
+     5
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "TechCrunch",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "date": "2026-12-28T22:30:28+00:00",
+    "summary": [
+     "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+     "The year started off awash in tech layoffs, including Amazon’s January announcement that it would cut about 16,000 corporate jobs.",
+     "But looking back, the picture doesn’t scream job apocalypse, at least not yet."
+    ],
+    "tag": "Privacy & safety",
+    "why": "A tool can expose customer data even when it works as advertised.",
+    "idea": "Check which permissions the tool needs and what users can turn off.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     20,
+     13,
+     0,
+     20,
+     10
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "The Verge",
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "date": "2026-12-29T17:44:41-05:00",
+    "summary": [
+     "In a recording obtained by the paper, he said, \"We're such retards.",
+     "The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public.",
+     "It was totally dumb and wrong and that’s on me."
+    ],
+    "tag": "AI tools",
+    "why": "A demo can hide how much checking the finished work needs.",
+    "idea": "Time one real task with and without the tool, including corrections.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     20,
+     0,
+     7,
+     10
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "Engadget",
+    "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+    "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+    "date": "2026-12-30T18:56:55+00:00",
+    "summary": [
+     "Anthropic has yet to publicly comment on the allegations.",
+     "SpaceX spent more than a year using Anthropic's AI models to improve the performance of its own Grok chatbot, reports The New York Times.",
+     "The practice, known as \"distillation,\" involves using the outputs of one large language model to train another."
+    ],
+    "tag": "AI tools",
+    "why": "A demo can hide how much checking the finished work needs.",
+    "idea": "Time one real task with and without the tool, including corrections.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     25,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "The Verge",
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "date": "2026-12-30T09:28:47-05:00",
+    "summary": [
+     "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+     "In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights.",
+     "Weights, the numerical parameters that determine how AI models achieve their outputs, would be highly valuable and create a major security risk far beyond Google in the hands of an attacker."
+    ],
+    "tag": "AI tools",
+    "why": "A demo can hide how much checking the finished work needs.",
+    "idea": "Time one real task with and without the tool, including corrections.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     24,
+     0,
+     7,
+     5
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "TechCrunch",
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "date": "2026-12-29T23:23:56+00:00",
+    "summary": [
+     "That means writing about founders and startups, as well as former upstarts that have turned into giants (ahem, Meta).",
+     "Original reporting takes all kinds of forms —narrative features, stories that reveal an emerging trend, or articles that introduce readers to unknown or even secretive business leaders.",
+     "Williams was sentenced to more than seven years in prison for the theft of the company’s trade secrets."
+    ],
+    "tag": "Technology",
+    "why": "Adoption depends on how easily people can switch.",
+    "idea": "Test the idea with a small group and measure repeat use after a week.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     15,
+     20,
+     0,
+     20,
+     5
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "The Verge",
+    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "date": "2026-12-30T08:00:00-05:00",
+    "summary": [
+     "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
+     "The industry was built with a great deal of support from Nvidia.",
+     "The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data."
+    ],
+    "tag": "Chips",
+    "why": "Chip supply affects how much it costs to run AI services.",
+    "idea": "Compare delivery dates and rental prices for the hardware involved.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     20,
+     23,
+     0,
+     7,
+     10
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "The Verge",
+    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "date": "2026-12-30T06:00:48-05:00",
+    "summary": [
+     "In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027.",
+     "While Google withdrew Daily Hub to “enhance its performance,” it makes no mention in its email as to why Camera Coach is also now being retired.",
+     "Next steps No action is needed on your part—Camera Coach will be removed automatically on January 31, 2027, and your existing photos and videos will not be affected."
+    ],
+    "tag": "Startups",
+    "why": "A new product gives buyers another way to solve an existing problem.",
+    "idea": "Ask three potential customers what they pay for their current workaround.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     20,
+     23,
+     0,
+     7,
+     10
+    ]
+   },
+   {
+    "cat": "AI",
+    "source": "The Verge",
+    "title": "PlayStation has been training AI on your personal data for months",
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "date": "2026-12-29T08:57:14-05:00",
+    "summary": [
+     "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
+     "The policy update took effect in September and doesn’t give gamers a clear way to opt out.",
+     "Personal information gathered by Sony may include names, usernames, passwords, email addresses, physical addresses, date of birth, billing information, and more."
+    ],
+    "tag": "Privacy & safety",
+    "why": "A tool can expose customer data even when it works as advertised.",
+    "idea": "Check which permissions the tool needs and what users can turn off.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     17,
+     0,
+     7,
+     10
+    ]
+   }
+  ],
+  "Reddit": [
+   {
+    "cat": "Reddit",
+    "title": "Micron Technology gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/MU/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=MU&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-30T19:06:57.825282+00:00",
+    "tag": "MU",
+    "summary": [
+     "ApeWisdom counted 204 mentions of MU on r/WallStreetBets in 24 hours.",
+     "The previous count was 132.",
+     "The tracker recorded 391 upvotes for the latest period."
+    ],
+    "why": "That’s 72 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about MU point to the same piece of news before drawing conclusions.",
+    "engagement": 595,
+    "growth": 72,
+    "points": [
+     20,
+     25,
+     15,
+     20,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "SPDR S&P 500 ETF Trust gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/SPY/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=SPY&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-30T19:06:57.825282+00:00",
+    "tag": "SPY",
+    "summary": [
+     "ApeWisdom counted 258 mentions of SPY on r/WallStreetBets in 24 hours.",
+     "The previous count was 234.",
+     "The tracker recorded 582 upvotes for the latest period."
+    ],
+    "why": "That’s 24 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about SPY point to the same piece of news before drawing conclusions.",
+    "engagement": 840,
+    "growth": 24,
+    "points": [
+     15,
+     25,
+     15,
+     20,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "Palo Alto Networks gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/PANW/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=PANW&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-30T19:06:57.825282+00:00",
+    "tag": "PANW",
+    "summary": [
+     "ApeWisdom counted 29 mentions of PANW on r/WallStreetBets in 24 hours.",
+     "The previous count was 3.",
+     "The tracker recorded 79 upvotes for the latest period."
+    ],
+    "why": "That’s 26 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about PANW point to the same piece of news before drawing conclusions.",
+    "engagement": 108,
+    "growth": 26,
+    "points": [
+     15,
+     25,
+     11,
+     16,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "Invesco QQQ ETF gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/QQQ/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=QQQ&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-30T19:06:57.825282+00:00",
+    "tag": "QQQ",
+    "summary": [
+     "ApeWisdom counted 72 mentions of QQQ on r/WallStreetBets in 24 hours.",
+     "The previous count was 51.",
+     "The tracker recorded 146 upvotes for the latest period."
+    ],
+    "why": "That’s 21 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about QQQ point to the same piece of news before drawing conclusions.",
+    "engagement": 218,
+    "growth": 21,
+    "points": [
+     15,
+     25,
+     12,
+     14,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "Palantir gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/PLTR/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=PLTR&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-30T19:06:57.825282+00:00",
+    "tag": "PLTR",
+    "summary": [
+     "ApeWisdom counted 40 mentions of PLTR on r/WallStreetBets in 24 hours.",
+     "The previous count was 15.",
+     "The tracker recorded 81 upvotes for the latest period."
+    ],
+    "why": "That’s 25 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about PLTR point to the same piece of news before drawing conclusions.",
+    "engagement": 121,
+    "growth": 25,
+    "points": [
+     15,
+     25,
+     11,
+     15,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "SpaceX gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/SPCX/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=SPCX&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-30T19:06:57.825282+00:00",
+    "tag": "SPCX",
+    "summary": [
+     "ApeWisdom counted 50 mentions of SPCX on r/WallStreetBets in 24 hours.",
+     "The previous count was 34.",
+     "The tracker recorded 238 upvotes for the latest period."
+    ],
+    "why": "That’s 16 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about SPCX point to the same piece of news before drawing conclusions.",
+    "engagement": 288,
+    "growth": 16,
+    "points": [
+     15,
+     25,
+     13,
+     12,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "DTE Energy gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/DTE/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=DTE&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-30T19:06:57.825282+00:00",
+    "tag": "DTE",
+    "summary": [
+     "ApeWisdom counted 33 mentions of DTE on r/WallStreetBets in 24 hours.",
+     "The previous count was 18.",
+     "The tracker recorded 280 upvotes for the latest period."
+    ],
+    "why": "That’s 15 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about DTE point to the same piece of news before drawing conclusions.",
+    "engagement": 313,
+    "growth": 15,
+    "points": [
+     15,
+     25,
+     13,
+     12,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "Trump Media & Technology Group gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/DJT/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=DJT&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-30T19:06:57.825282+00:00",
+    "tag": "DJT",
+    "summary": [
+     "ApeWisdom counted 15 mentions of DJT on r/WallStreetBets in 24 hours.",
+     "The previous count was 4.",
+     "The tracker recorded 41 upvotes for the latest period."
+    ],
+    "why": "That’s 11 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about DJT point to the same piece of news before drawing conclusions.",
+    "engagement": 56,
+    "growth": 11,
+    "points": [
+     20,
+     25,
+     9,
+     11,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "Meta Platforms (Facebook) gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/META/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=META&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-30T19:06:57.825282+00:00",
+    "tag": "META",
+    "summary": [
+     "ApeWisdom counted 26 mentions of META on r/WallStreetBets in 24 hours.",
+     "The previous count was 6.",
+     "The tracker recorded 49 upvotes for the latest period."
+    ],
+    "why": "That’s 20 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about META point to the same piece of news before drawing conclusions.",
+    "engagement": 75,
+    "growth": 20,
+    "points": [
+     15,
+     25,
+     10,
+     14,
+     15
+    ]
+   },
+   {
+    "cat": "Reddit",
+    "title": "Carvana gains attention on WallStreetBets",
+    "source": "ApeWisdom",
+    "url": "https://apewisdom.io/stocks/CVNA/",
+    "discussion": "https://www.reddit.com/r/wallstreetbets/search/?q=CVNA&restrict_sr=1&sort=top&t=day",
+    "date": "2026-12-30T19:06:57.825282+00:00",
+    "tag": "CVNA",
+    "summary": [
+     "ApeWisdom counted 13 mentions of CVNA on r/WallStreetBets in 24 hours.",
+     "The previous count was 1.",
+     "The tracker recorded 291 upvotes for the latest period."
+    ],
+    "why": "That’s 12 more mentions in a day. The count includes critics and fans alike.",
+    "idea": "Check whether several independent posts about CVNA point to the same piece of news before drawing conclusions.",
+    "engagement": 304,
+    "growth": 12,
+    "points": [
+     15,
+     25,
+     13,
+     11,
+     15
+    ]
+   }
+  ],
+  "Markets": [
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "title": "Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data",
+    "url": "https://www.fool.com/investing/2026/12/30/will-the-fed-hike-rates-again-in-january-what-investors-should-watch-in-the-jan-13-data/",
+    "date": "2026-12-30T10:05:01-05:00",
+    "summary": [
+     "Indeed, it would take something of a miracle to sidestep the decision that’s largely already mentally been made.",
+     "This past year may have been a tough one for new borrowers, but it was certainly a fruitful one for new bond buyers as well as anyone with in a money market fund.",
+     "All told, the Federal Reserve raised the Fed Funds Rate by 50 basis points in 2026, lifting all other interest rates with it."
+    ],
+    "tag": "Economy",
+    "why": "Borrowing costs affect both household spending and company profits.",
+    "idea": "Check which firms have loans coming due in the next year.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     24,
+     0,
+     20,
+     10
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "title": "Red Violet's 2027 Outlook: Identity Platform Sees Strong Revenue Growth and Customer Demand",
+    "url": "https://www.fool.com/coverage/moneyball/2026/12/30/red-violet-s-2027-outlook-identity-platform-sees-strong-revenue-growth-and-customer-demand/",
+    "date": "2026-12-30T13:25:12-05:00",
+    "summary": [
+     "Picture a professional realtor walking into an unfamiliar home, wondering who or what they might encounter.",
+     "The app they open on their phone runs a quick, automated screening to confirm the potential customer's identity and history before the front door even opens.",
+     "Red Violet  built its business around that exact moment of uncertainty, providing identity intelligence solutions that verify people, businesses, and risk profiles in real-time."
+    ],
+    "tag": "Earnings",
+    "why": "Sales can grow while costs eat up the gains.",
+    "idea": "Compare the latest sales and profit figures with the same quarter last year.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     20,
+     25,
+     0,
+     20,
+     10
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "title": "If a Bear Market Is Coming in 2027, This Was Warren Buffett's Best Investing Advice",
+    "url": "https://www.fool.com/investing/2026/12/30/if-a-bear-market-is-coming-in-2027-this-was-warren-buffetts-best-investing-advice/",
+    "date": "2026-12-30T11:30:02-05:00",
+    "summary": [
+     "The Oracle of Omaha never claimed to know when stocks would fall.",
+     "But he did know how to get ready for it.",
+     "The investing world lost its most famous teacher this year."
+    ],
+    "tag": "Markets",
+    "why": "A price move alone cannot show whether the business has changed.",
+    "idea": "Compare the news with the company’s latest filing and cash flow.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     24,
+     0,
+     20,
+     5
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "title": "Billionaire Investor Stanley Druckenmiller Eliminated His Fund's Position in Alphabet and Piled Into a Stock That Is Positioning Itself Like Shopify But for Videogames",
+    "url": "https://www.fool.com/investing/2026/12/30/billionaire-investor-stanley-druckenmiller-eliminated-his-fund-s-position-in-alphabet-and-piled-into-a-stock-that-is-positioning-itself-like-shopify-but-for-videogames/",
+    "date": "2026-12-30T11:45:02-05:00",
+    "summary": [
+     "Druckenmiller is considered one of the best investors ever.",
+     "Few investors have a record like Stanley Druckenmiller.",
+     "He founded Duquesne Capital in 1981, spent a stretch running George Soros's Quantum Fund, and helped Soros successfully bet against the British pound in 1992."
+    ],
+    "tag": "Markets",
+    "why": "A price move alone cannot show whether the business has changed.",
+    "idea": "Compare the news with the company’s latest filing and cash flow.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     24,
+     0,
+     13,
+     10
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "title": "4 Stocks Fools Will Be Watching in 2027. Will You?",
+    "url": "https://www.fool.com/investing/2026/12/30/4-stocks-fools-will-be-watching-in-2027-will-you/",
+    "date": "2026-12-30T14:00:02-05:00",
+    "summary": [
+     "Each of them picked one stock they'll be watching in 2027 and told us what they'll be looking for.",
+     "They came back with an artificial intelligence (AI) software company, a government contractor, a rocket maker, and a streaming giant.",
+     "These are their personal views, not official Motley Fool recommendations or personalized advice."
+    ],
+    "tag": "Markets",
+    "why": "A price move alone cannot show whether the business has changed.",
+    "idea": "Compare the news with the company’s latest filing and cash flow.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     20,
+     25,
+     0,
+     20,
+     5
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "title": "If You'd Invested $10,000 in the S&P 500 on the Last Day of 2025, You'd Have $10,980",
+    "url": "https://www.fool.com/investing/2026/12/30/if-you-d-invested-usd10-000-in-the-s-and-p-500-on-the-last-day-of-2025-you-d-have-usd10-980/",
+    "date": "2026-12-30T13:00:02-05:00",
+    "summary": [
+     "Most of this year’s market return might have gone to people who ignored their accounts in December.",
+     "The S&P 500 ( ^GSPC -0.91% ) made investing look easy for three years.",
+     "The benchmark posted double-digit gains in 2023, 2024, and 2025, and plenty of people got used to watching their balances climb."
+    ],
+    "tag": "Funding",
+    "why": "New funding can reveal where a company plans to hire or buy tools.",
+    "idea": "Look for new job listings that name a problem an outside vendor could solve.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     20,
+     25,
+     0,
+     20,
+     5
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "title": "How to Build a $100-a-Month Dividend Portfolio in 2027 With 3 Stocks That Pay Quarterly",
+    "url": "https://www.fool.com/investing/2026/12/30/how-to-build-a-usd100-a-month-dividend-portfolio-in-2027-with-3-stocks-that-pay-quarterly/",
+    "date": "2026-12-30T12:00:02-05:00",
+    "summary": [
+     "Getting a dividend payment every month is surprisingly easy, but one of these stocks makes it fairly expensive.",
+     "An investment of about $34,700 split among Verizon , PepsiCo , and Coca-Cola  could generate a little over $100 in dividends every month before taxes.",
+     "While all three companies pay dividends quarterly, their payment dates fell in 12 different months this year."
+    ],
+    "tag": "Markets",
+    "why": "A price move alone cannot show whether the business has changed.",
+    "idea": "Compare the news with the company’s latest filing and cash flow.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     20,
+     24,
+     0,
+     20,
+     5
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "title": "3 Stocks Down 30% or More That Can Rebound in 2027",
+    "url": "https://www.fool.com/investing/2026/12/30/3-stocks-down-30-or-more-that-can-rebound-in-2027/",
+    "date": "2026-12-30T10:39:02-05:00",
+    "summary": [
+     "Netflix, Reddit, and Alibaba have each lost more than a third of their value this year.",
+     "Each has real problems, but each also has strengths the sell-off may have buried.",
+     "Netflix , Reddit , and Alibaba  have each fallen by more than 30% in 2026, with Reddit stock cut nearly in half."
+    ],
+    "tag": "Markets",
+    "why": "A price move alone cannot show whether the business has changed.",
+    "idea": "Compare the news with the company’s latest filing and cash flow.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     20,
+     24,
+     0,
+     20,
+     5
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "title": "Texas Gov.-Elect Gina Hinojosa Will Take Office in 3 Weeks. Here's Why That's Good News for SpaceX Stock.",
+    "url": "https://www.fool.com/investing/2026/12/30/texas-gov-elect-gina-hinojosa-will-take-office-in-3-weeks-here-s-why-that-s-good-news-for-spacex-stock/",
+    "date": "2026-12-30T13:00:02-05:00",
+    "summary": [
+     "The changing political landscape in Texas may not be as problematic for Elon Musk's AI ambitions as investors think.",
+     "One of the biggest storylines that came out of November's midterm elections was the growing political backlash against artificial intelligence (AI).",
+     "Democrats successfully tapped into voters' frustrations over AI's impact on rising electricity bills, water consumption, and the labor market."
+    ],
+    "tag": "Markets",
+    "why": "A price move alone cannot show whether the business has changed.",
+    "idea": "Compare the news with the company’s latest filing and cash flow.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     20,
+     25,
+     0,
+     13,
+     10
+    ]
+   },
+   {
+    "cat": "Markets",
+    "source": "The Motley Fool",
+    "title": "Sandisk Was the Second-Best S&P 500 Performer in 2026. Can It Be the Best in 2027?",
+    "url": "https://www.fool.com/investing/2026/12/30/sandisk-was-the-second-best-s-and-p-500-performer-in-2026-can-it-be-the-best-in-2027/",
+    "date": "2026-12-30T10:16:01-05:00",
+    "summary": [
+     "The tailwinds that sent Sandisk soaring this year should persist.",
+     "It has delivered around 195% growth, just barely edging out third-place Dell .",
+     "However, it's far behind first-place Moderna , which rose around 750% for the year."
+    ],
+    "tag": "Markets",
+    "why": "A price move alone cannot show whether the business has changed.",
+    "idea": "Compare the news with the company’s latest filing and cash flow.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     15,
+     24,
+     0,
+     20,
+     5
+    ]
+   }
+  ],
+  "Ideas": [
+   {
+    "cat": "Ideas",
+    "source": "TechCrunch",
+    "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-30T15:00:00+00:00",
+    "summary": [
+     "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+     "Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "We whittle those applications down to the top 200 contenders, and of them, the top 20 compete on the big stage to become the winner, taking home the Startup Battlefield Cup and a cash prize of $100,000."
+    ],
+    "tag": "Startups",
+    "why": "A new product gives buyers another way to solve an existing problem.",
+    "idea": "Ask three potential customers what they pay for their current workaround.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     24,
+     0,
+     19,
+     15
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "TechCrunch",
+    "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-29T16:00:00+00:00",
+    "summary": [
+     "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+     "Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "We whittle those applications down to the top 200 contenders, and of them, the top 20 compete on the big stage to become the winner, taking home the Startup Battlefield Cup and a cash prize of $100,000."
+    ],
+    "tag": "Startups",
+    "why": "A new product gives buyers another way to solve an existing problem.",
+    "idea": "Ask three potential customers what they pay for their current workaround.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     18,
+     0,
+     19,
+     15
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "TechCrunch",
+    "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-29T15:00:00+00:00",
+    "summary": [
+     "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too.",
+     "Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+     "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants."
+    ],
+    "tag": "Work",
+    "why": "Changes in hiring can show which skills employers still need.",
+    "idea": "Compare entry-level and senior openings at three affected employers.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     18,
+     0,
+     19,
+     15
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "TechCrunch",
+    "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-28T16:00:00+00:00",
+    "summary": [
+     "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+     "Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "We whittle those applications down to the top 200 contenders, and of them, the top 20 compete on the big stage to become the winner, taking home the Startup Battlefield Cup and a cash prize of $100,000."
+    ],
+    "tag": "Startups",
+    "why": "A new product gives buyers another way to solve an existing problem.",
+    "idea": "Ask three potential customers what they pay for their current workaround.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     12,
+     0,
+     20,
+     15
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "Crunchbase News",
+    "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
+    "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+    "date": "2026-12-30T12:00:35+00:00",
+    "summary": [
+     "Through mid-December, 73 venture-backed private companies worldwide had agreed to be acquired this year at valuations of $1 billion or more, per Crunchbase data.",
+     "The number of billion-dollar-plus startup acquisitions is growing at a rapid clip.",
+     "That’s up 30.4% compared with all of 2025 and more than double the 35 acquisitions in that price range that occurred in 2024."
+    ],
+    "tag": "Deals",
+    "why": "New owners often change suppliers and combine teams.",
+    "idea": "Look for overlapping services and check which contracts are up for renewal.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     23,
+     0,
+     13,
+     10
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "Crunchbase News",
+    "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
+    "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+    "date": "2026-12-28T12:00:34+00:00",
+    "summary": [
+     "From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks.",
+     "For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded companies.",
+     "We run down 12 of the startup records that got smashed this year."
+    ],
+    "tag": "Funding",
+    "why": "New funding can reveal where a company plans to hire or buy tools.",
+    "idea": "Look for new job listings that name a problem an outside vendor could solve.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     11,
+     0,
+     20,
+     15
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "TechCrunch",
+    "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-28T15:00:00+00:00",
+    "summary": [
+     "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+     "Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "We whittle those applications down to the top 200 contenders, and of them, the top 20 compete on the big stage to become the winner, taking home the Startup Battlefield Cup and a cash prize of $100,000."
+    ],
+    "tag": "Startups",
+    "why": "A new product gives buyers another way to solve an existing problem.",
+    "idea": "Ask three potential customers what they pay for their current workaround.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     11,
+     0,
+     20,
+     15
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "Tech.eu",
+    "title": "AI predictions for 2027: experts weigh in",
+    "url": "https://tech.eu/2026/12/30/ai-predictions-for-2027/",
+    "date": "2026-12-30T12:30:00+00:00",
+    "summary": [
+     "Over three billion people globally are estimated to be using generative AI, while nearly 90 per cent of organisations surveyed by McKinsey report using AI in at least one business function.",
+     "Yet, as AI becomes increasingly embedded in the workplace, questions persist over whether the technology is delivering meaningful returns on the vast sums being invested in it.",
+     "Here, AI business leaders share predictions for the year ahead."
+    ],
+    "tag": "AI tools",
+    "why": "A demo can hide how much checking the finished work needs.",
+    "idea": "Time one real task with and without the tool, including corrections.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     20,
+     23,
+     0,
+     20,
+     5
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "TechCrunch",
+    "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-27T16:00:00+00:00",
+    "summary": [
+     "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+     "Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "We whittle those applications down to the top 200 contenders, and of them, the top 20 compete on the big stage to become the winner, taking home the Startup Battlefield Cup and a cash prize of $100,000."
+    ],
+    "tag": "Startups",
+    "why": "A new product gives buyers another way to solve an existing problem.",
+    "idea": "Ask three potential customers what they pay for their current workaround.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     5,
+     0,
+     19,
+     15
+    ]
+   },
+   {
+    "cat": "Ideas",
+    "source": "TechCrunch",
+    "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-27T15:00:00+00:00",
+    "summary": [
+     "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+     "Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "We whittle those applications down to the top 200 contenders, and of them, the top 20 compete on the big stage to become the winner, taking home the Startup Battlefield Cup and a cash prize of $100,000."
+    ],
+    "tag": "Startups",
+    "why": "A new product gives buyers another way to solve an existing problem.",
+    "idea": "Ask three potential customers what they pay for their current workaround.",
+    "engagement": 0,
+    "auto": true,
+    "points": [
+     25,
+     5,
+     0,
+     19,
+     15
+    ]
+   }
+  ]
+ }
+}
